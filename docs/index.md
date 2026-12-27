@@ -5,6 +5,7 @@ title: "ADA SITE Wiki"
 # ADA SITE Wiki
 
 Student-maintained description and syllabi of courses for ADA university. Currently covered majors are IT and CS (will add more in the future).
+Only courses with their syllabus uploaded will be reflected in the sidebar.
 
 ## Programs
 
