@@ -31,3 +31,5 @@ Live site: `https://ada-site-wiki.github.io/`
 <a href="https://github.com/ada-site-wiki/ada-site-wiki.github.io/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=ada-site-wiki/ada-site-wiki.github.io" alt="Contributors" />
 </a>
+
+Thank you so much for your contributions!
