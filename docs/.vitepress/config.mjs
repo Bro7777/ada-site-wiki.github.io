@@ -43,10 +43,12 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'BS in CS', link: '/cs/' },
       { text: 'BS in IT', link: '/it/' },
+      { text: 'Course Map', link: '/map' },
       { text: 'Contributing', link: '/contributing' },
     ],
     sidebar: [
       { text: 'Home', link: '/' },
+      { text: 'Course Map', link: '/map' },
       {
         text: 'Programs',
         collapsed: false,

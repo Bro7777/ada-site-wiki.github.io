@@ -10,6 +10,7 @@ Student-maintained description and syllabi of courses for ADA university. Curren
 
 - [BS in Computer Science](cs/index.md) — core courses & 13 major electives
 - [BS in Information Technologies](it/index.md) — core courses & 11 major electives
+- [Course Map](map.md) — 4-year prerequisite tree
 
 ## Difficulty scale
 
