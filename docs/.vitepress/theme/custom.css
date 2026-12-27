@@ -1,0 +1,47 @@
+/* Low-config vanilla VitePress v2 + CS168 (Just the Docs) palette */
+:root {
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f5f6fa;
+  --vp-c-bg-soft: #f5f6fa;
+  --vp-c-text-1: #27262b;
+  --vp-c-text-2: #5c5962;
+  --vp-c-divider: #eeebee;
+  --vp-c-brand-1: #7253ed;
+  --vp-c-brand-2: #5936e8;
+  --vp-c-brand-3: #7253ed;
+  --vp-c-brand-soft: rgba(114, 83, 237, 0.08);
+  --vp-shadow-1: none;
+  --vp-shadow-2: none;
+  --vp-shadow-3: none;
+}
+
+.dark {
+  --vp-c-bg: #1e1d22;
+  --vp-c-bg-alt: #18171c;
+  --vp-c-bg-soft: #25242b;
+  --vp-c-text-1: #eceaef;
+  --vp-c-text-2: #b4b0ba;
+  --vp-c-divider: #2e2c35;
+  --vp-c-brand-1: #9f87ff;
+  --vp-c-brand-2: #b7a4ff;
+  --vp-c-brand-3: #9f87ff;
+  --vp-c-brand-soft: rgba(159, 135, 255, 0.14);
+}
+
+/* Signature Just the Docs underlined links */
+.vp-doc a {
+  text-decoration: underline;
+  text-decoration-color: var(--vp-c-divider);
+  text-underline-offset: 2px;
+}
+
+.vp-doc a:hover {
+  text-decoration-color: var(--vp-c-brand-1);
+}
+
+/* Monospace course codes in curriculum tables */
+.vp-doc td:first-child a[href*="/courses/"] {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.85em;
+  white-space: nowrap;
+}

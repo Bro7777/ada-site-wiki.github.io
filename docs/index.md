@@ -1,0 +1,26 @@
+---
+title: "ADA SITE Wiki"
+---
+
+# ADA SITE Wiki
+
+Student-maintained description and syllabi of courses for ADA university. Currently covered majors are IT and CS (will add more in the future).
+
+## Programs
+
+- [BS in Computer Science](cs/index.md) — core courses & 13 major electives
+- [BS in Information Technologies](it/index.md) — core courses & 11 major electives
+
+## Difficulty scale
+
+| Rating | Meaning |
+| --- | --- |
+| `1–2 / 10` | Light workload, straightforward exams |
+| `3–4 / 10` | Manageable with steady effort |
+| `5–6 / 10` | Average major course |
+| `7–8 / 10` | Heavy assignments or demanding exams |
+| `9–10 / 10` | Very demanding; plan lighter load alongside |
+
+## Contribute
+
+See [Contributing](contributing.md) and the blank [Course Template](template.md).
