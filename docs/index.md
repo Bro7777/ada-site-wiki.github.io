@@ -21,7 +21,7 @@ Only courses with their syllabus uploaded will be reflected in the sidebar.
 | `3–4 / 10` | Manageable with steady effort |
 | `5–6 / 10` | Average major course |
 | `7–8 / 10` | Average math course |
-| `9–10 / 10` | Expect to fail |
+| `9–10 / 10` | Quantum Physics / Rocket Science |
 
 ## Contribute
 
