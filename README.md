@@ -25,3 +25,9 @@ npm run preview
 - `docs/template.md` — blank course template
 
 Live site: `https://ada-site-wiki.github.io/`
+
+## Contributors
+
+<a href="https://github.com/ada-site-wiki/ada-site-wiki.github.io/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ada-site-wiki/ada-site-wiki.github.io" alt="Contributors" />
+</a>
