@@ -20,8 +20,8 @@ Only courses with their syllabus uploaded will be reflected in the sidebar.
 | `1–2 / 10` | Light workload, straightforward exams |
 | `3–4 / 10` | Manageable with steady effort |
 | `5–6 / 10` | Average major course |
-| `7–8 / 10` | Heavy assignments or demanding exams |
-| `9–10 / 10` | Very demanding; plan lighter load alongside |
+| `7–8 / 10` | Average math course |
+| `9–10 / 10` | Expect to fail |
 
 ## Contribute
 
