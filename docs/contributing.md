@@ -18,6 +18,13 @@ title: "Contributing"
 - Click **Edit this page** on any course to open GitHub's web editor.
 - Edit the markdown file and open a pull request.
 
+### If you want to upload a PDF
+
+- Fork the repository.
+- Upload the PDF file to `docs/public/syllabi/xxx-123-2026.pdf`.
+- Link it in your markdown file as `(PDF_NAME)[docs/public/syllabi/xxx-123-2026.pdf]`.
+- File a pull request. 
+
 ## Difficulty scale
 
 - Rated `1–10` (`1` = easiest, `10` = hardest).
