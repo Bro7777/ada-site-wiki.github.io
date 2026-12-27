@@ -22,7 +22,7 @@ title: "Contributing"
 
 - Fork the repository.
 - Upload the PDF file to `docs/public/syllabi/xxx-123-2026.pdf`.
-- Link it in your markdown file as `[PDF_NAME](docs/public/syllabi/xxx-123-2026.pdf)`.
+- Link it in your markdown file as `[PDF_NAME](/public/syllabi/xxx-123-2026.pdf)`.
 - File a pull request. 
 
 ## Difficulty scale
